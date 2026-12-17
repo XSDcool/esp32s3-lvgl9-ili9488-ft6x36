@@ -104,4 +104,6 @@ th = task_handler.TaskHandler()
 
 预编译固件
 
-见仓库 firmware/ 目录或 Releases 页面。
+## 预编译固件
+
+见右侧 Releases 页面，下载 `lvgl_micropy_ESP32_GENERIC_S3-SPIRAM_OCT-16.bin`。
